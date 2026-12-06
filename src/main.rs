@@ -3,6 +3,7 @@ use std::{fs, println};
 
 mod day1;
 mod day2;
+mod day3;
 
 fn main() {
 
@@ -20,6 +21,8 @@ fn main() {
 		("1", "2") => day1::product_least_common_ids(problem_input),
 		("2", "1") => day2::farming_robot_distance(problem_input),
 		("2", "2") => day2::max_farming_robot_distance(problem_input),
+		("3", "1") => day3::how_many_squares_in_forest(problem_input),
+		("3", "2") => day3::how_many_squares_in_nongrid_forest(problem_input),
 		_ => None,
 	};
 
